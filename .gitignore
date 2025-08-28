@@ -1,0 +1,6 @@
+.env
+chroma_db/
+.venv/
+anime_recommender.egg-info/
+logs/
+__pycache__/
