@@ -42,6 +42,7 @@ An end-to-end ML-powered recommendation system that suggests anime titles based 
 Anime-Recommender-System/
 │── app/                  # Streamlit application
 │   └── app.py
+|── config/               # Configuration files
 │── pipeline/             # Data & recommendation pipelines
 │   ├── pipeline.py
 │   └── build_pipeline.py
